@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Blog</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="#" class="logo"> Blog</a>
+    <div class="nav-actions">
+      <input type="text" id="searchInput" placeholder="Search blogs...">
+      <button id="themeToggle">🌙</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero animate-fade-in">
+    <div class="hero-content">
+      <h1>Welcome to My Blog ✨</h1>
+      <p>Sharing insights on <strong>Web Development</strong>, <strong>Design</strong>, and <strong>Productivity</strong>.<br>
+         Explore my latest posts and projects below.</p>
+      <a href="#blogs" class="hero-btn">Browse Blogs ↓</a>
+    </div>
+  </header>
+
+  <!-- Filters -->
+  <section class="filters animate-slide-up" id="blogs">
+    <button class="filter-btn" data-category="all">All</button>
+    <button class="filter-btn" data-category="Web">Web</button>
+    <button class="filter-btn" data-category="Design">Design</button>
+    <button class="filter-btn" data-category="Productivity">Productivity</button>
+    <button class="filter-btn" data-category="Career">Career</button>
+  </section>
+
+  <!-- Blog Container -->
+  <main class="blog-container" id="blogContainer"></main>
+
+  <!-- Footer -->
+  <footer class="footer animate-fade-in">
+    <p>© 2025 My Portfolio Blog. All rights reserved.</p>
+    <div class="socials">
+      <a href="#" target="_blank">🐦 Twitter</a>
+      <a href="#" target="_blank">💼 LinkedIn</a>
+      <a href="#" target="_blank">📷 Instagram</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
